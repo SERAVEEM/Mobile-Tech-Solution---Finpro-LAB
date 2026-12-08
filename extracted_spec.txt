@@ -1,0 +1,186 @@
+
+
+w14:paraId="5AA02682" w14:textId="0CEB5BA8" w:rsidR="00811C48" w:rsidRPr="001E7ABE" w:rsidRDefault="004B6AFE" w:rsidP="004B6AFE">Project Case
+w14:paraId="4CF23772" w14:textId="58BBC4F7" w:rsidR="00E0375C" w:rsidRPr="00876A58" w:rsidRDefault="00156677" w:rsidP="005B66A9">
+w14:paraId="2FE5C9A0" w14:textId="5BE6F53B" w:rsidR="002A5C7E" w:rsidRDefault="002A5C7E" w:rsidP="00B67595">COSC6103001
+w14:paraId="36656A16" w14:textId="7C120F6E" w:rsidR="00235C36" w:rsidRPr="00876A58" w:rsidRDefault="002A5C7E" w:rsidP="00B67595">Mobile Technology Solution
+w14:paraId="6BA3B1F2" w14:textId="77777777" w:rsidR="00E0375C" w:rsidRPr="00876A58" w:rsidRDefault="00E0375C" w:rsidP="00422134">
+w14:paraId="594E1601" w14:textId="1A0BA3CB" w:rsidR="00F80742" w:rsidRPr="00D121E5" w:rsidRDefault="002A5C7E" w:rsidP="008B08C6">Computer Science
+w14:paraId="0F90D212" w14:textId="749D533A" w:rsidR="000732DF" w:rsidRPr="00D121E5" w:rsidRDefault="002A5C7E" w:rsidP="000732DF">O272-COSC6103-VB02-00 
+w14:paraId="20943E87" w14:textId="249E7863" w:rsidR="00535DA7" w:rsidRPr="00876A58" w:rsidRDefault="00535DA7" w:rsidP="005B66A9">Valid on Odd Semester Year 2026/2027
+w14:paraId="22DD953F" w14:textId="7C33527F" w:rsidR="00D37E0D" w:rsidRPr="001E7ABE" w:rsidRDefault="002E3324" w:rsidP="001E7ABE">Revision 00
+w14:paraId="61BD2150" w14:textId="5A0B77B8" w:rsidR="00643F75" w:rsidRPr="009219A1" w:rsidRDefault="00643F75" w:rsidP="005B66A9">
+w14:paraId="11866FD2" w14:textId="2BAEBCEE" w:rsidR="0067791B" w:rsidRDefault="006929C3" w:rsidP="00EF0516">Kelompok tidak diperkenankan untuk:
+w14:paraId="6992D05F" w14:textId="5B6A6F25" w:rsidR="008265F8" w:rsidRPr="008265F8" w:rsidRDefault="008265F8" w:rsidP="008265F8">Members of the group are prohibited from:
+w14:paraId="5FAD049F" w14:textId="2998D0F4" w:rsidR="0067791B" w:rsidRDefault="0067791B" w:rsidP="00EF0516">Melihat sebagian atau seluruh jawaban kelompok lain,
+w14:paraId="794C3587" w14:textId="17C384F1" w:rsidR="008265F8" w:rsidRPr="008265F8" w:rsidRDefault="008265F8" w:rsidP="008265F8">Seeing a part or the whole answer from other groups,
+w14:paraId="42B9C28B" w14:textId="42CFD044" w:rsidR="0067791B" w:rsidRDefault="0067791B" w:rsidP="00EF0516">Menyadur sebagian atau seluruh jawaban dari buku, catatan, video, dan jenis referensi lainnya,
+w14:paraId="2EDE921E" w14:textId="23CFF9ED" w:rsidR="008265F8" w:rsidRPr="008265F8" w:rsidRDefault="000D1BCE" w:rsidP="008265F8">Retell a part or the whole answer from books, notes, videos, and other references,
+w14:paraId="3E3CE5E5" w14:textId="07DC3354" w:rsidR="0067791B" w:rsidRDefault="007052E0" w:rsidP="00EF0516">Menyadur sebagian atau seluruh jawaban dari internet,
+w14:paraId="25A9D15E" w14:textId="19541700" w:rsidR="008265F8" w:rsidRPr="008265F8" w:rsidRDefault="000D1BCE" w:rsidP="008265F8">Retell a part or the whole answer from the internet,
+w14:paraId="28AFF960" w14:textId="1DCB8896" w:rsidR="0067791B" w:rsidRPr="008265F8" w:rsidRDefault="007A7036" w:rsidP="00EF0516">Mengumpulkan jawaban yang tidak sesuai dengan tema soal,
+w14:paraId="10E5F61A" w14:textId="77777777" w:rsidR="008265F8" w:rsidRPr="008265F8" w:rsidRDefault="008265F8" w:rsidP="008265F8">Submitting an answer with a different theme from the given case,
+w14:paraId="4F497F1E" w14:textId="27AEC0AB" w:rsidR="008265F8" w:rsidRDefault="000D1BCE" w:rsidP="008265F8">Melakukan tindakan yang menyebabkan jawaban dicontek oleh orang lain atau kelompok lain, baik disengaja maupun tidak disengaja,
+w14:paraId="466ED0A7" w14:textId="6866046A" w:rsidR="008265F8" w:rsidRPr="008265F8" w:rsidRDefault="008265F8" w:rsidP="008265F8">Doing action that could result the answer being copied by someone or other groups, intentionally or unintentionally,
+w14:paraId="1F8ED832" w14:textId="5F129AD5" w:rsidR="00C85ABB" w:rsidRPr="00CA2529" w:rsidRDefault="00C85ABB" w:rsidP="00EF0516">Melakukan tindakan kecurangan lainnya.
+w14:paraId="38B1FEF5" w14:textId="386E7881" w:rsidR="00C85ABB" w:rsidRPr="003E5642" w:rsidRDefault="00C85ABB" w:rsidP="00EF0516">Committing other dishonest actions.
+w14:paraId="5FE13FB9" w14:textId="77777777" w:rsidR="0067791B" w:rsidRPr="00BD0E8D" w:rsidRDefault="0067791B" w:rsidP="00EF0516">
+w14:paraId="7535D842" w14:textId="77777777" w:rsidR="00345281" w:rsidRDefault="0067791B" w:rsidP="00345281">Jika kelompok terbukti melakukan tindakan seperti yang dicantumkan pada butir ke-1, maka nilai mahasiswa dan/atau kelompok yang melakukan kecurangan, baik menyontek atau dicontek, akan dinolkan sesuai dengan peraturan yang berlaku.
+w14:paraId="3D9CEEDD" w14:textId="6EE30A85" w:rsidR="007E0CB9" w:rsidRDefault="00345281" w:rsidP="007E0CB9">If it has been proven that a group has committed dishonest actions outlined in point 1 above, the whole  groups related to the incident, regardless of which one copies or has their answer copied, will be issued a score of zero according to the regulation.
+w14:paraId="22B79EA2" w14:textId="76043D9A" w:rsidR="000D1BCE" w:rsidRPr="00F23967" w:rsidRDefault="000D1BCE" w:rsidP="00F23967">
+w14:paraId="24B4C696" w14:textId="77777777" w:rsidR="007E0CB9" w:rsidRDefault="00BC18A9" w:rsidP="007E0CB9">Jawaban yang dapat diterima dan dinilai adalah jawaban yang dikumpulkan sebelum batas waktu yang telah ditentukan.
+w14:paraId="0A0A4939" w14:textId="2F171CB3" w:rsidR="007E0CB9" w:rsidRPr="007E0CB9" w:rsidRDefault="007E0CB9" w:rsidP="007E0CB9">The answer must be submitted before the designated deadline to be accepted and graded,
+w14:paraId="3FFC3E75" w14:textId="7598AF9A" w:rsidR="007B72CA" w:rsidRDefault="007B72CA" w:rsidP="00CD0A8B">
+w14:paraId="5A8D5486" w14:textId="77777777" w:rsidR="007E0CB9" w:rsidRDefault="001E4C25" w:rsidP="007E0CB9">Jawaban akan dinilai berdasarkan teknik atau metode yang diajarkan pada kelas praktikum dengan menggunakan software yang sudah ditentukan.
+w14:paraId="6D463193" w14:textId="755D8A60" w:rsidR="007E0CB9" w:rsidRPr="007E0CB9" w:rsidRDefault="007E0CB9" w:rsidP="007E0CB9">The scoring will be based on the materials taught during the practicum classes using the designated software. Using different software than requested may result in your answer not being graded.
+w14:paraId="285BFE8E" w14:textId="284CE544" w:rsidR="004B4944" w:rsidRPr="004B4944" w:rsidRDefault="004B4944" w:rsidP="004B4944">
+w14:paraId="5E8ECE44" w14:textId="77777777" w:rsidR="000772E3" w:rsidRDefault="00C62640" w:rsidP="000772E3">Jika Anda tidak membaca peraturan ini, maka Anda dianggap sudah membaca dan menyetujuinya.
+w14:paraId="5E39E6B8" w14:textId="6A266957" w:rsidR="000772E3" w:rsidRDefault="000772E3" w:rsidP="000772E3">By taking this exam, you agree to these regulations, regardless of whether you have read it or not.
+w14:paraId="5EA40C6A" w14:textId="739A7012" w:rsidR="000D1BCE" w:rsidRPr="00F23967" w:rsidRDefault="000D1BCE" w:rsidP="00F23967">
+w14:paraId="7F472DC7" w14:textId="77777777" w:rsidR="002A7D96" w:rsidRDefault="002A7D96" w:rsidP="002A7D96">Persentase penilaian untuk matakuliah ini adalah sebagai berikut:
+w14:paraId="68B42DF7" w14:textId="7AC2F615" w:rsidR="002A7D96" w:rsidRPr="00A031F5" w:rsidRDefault="002A7D96" w:rsidP="002A7D96">The score will be distributed as follows:
+w14:paraId="6354548A" w14:textId="77777777" w:rsidR="002A7D96" w:rsidRPr="007E1E52" w:rsidRDefault="002A7D96" w:rsidP="0036570E">Tugas Mandiri
+w14:paraId="353C1CFB" w14:textId="77777777" w:rsidR="002A7D96" w:rsidRPr="007E1E52" w:rsidRDefault="002A7D96" w:rsidP="0036570E">Assignment
+w14:paraId="5E30A3C5" w14:textId="77777777" w:rsidR="002A7D96" w:rsidRPr="007E1E52" w:rsidRDefault="002A7D96" w:rsidP="0036570E">Proyek
+w14:paraId="0B07AD90" w14:textId="77777777" w:rsidR="002A7D96" w:rsidRPr="007E1E52" w:rsidRDefault="002A7D96" w:rsidP="0036570E">Project
+w14:paraId="409A1D7E" w14:textId="77777777" w:rsidR="002A7D96" w:rsidRPr="002B1798" w:rsidRDefault="002A7D96" w:rsidP="0036570E">UAP
+w14:paraId="736A3CBE" w14:textId="77777777" w:rsidR="002A7D96" w:rsidRPr="007E1E52" w:rsidRDefault="002A7D96" w:rsidP="0036570E">Final Exam
+w14:paraId="702DE6B2" w14:textId="497986FE" w:rsidR="002A7D96" w:rsidRPr="002A5C7E" w:rsidRDefault="002A5C7E" w:rsidP="0036570E">-
+w14:paraId="2BF83540" w14:textId="4206D071" w:rsidR="002A7D96" w:rsidRPr="002A5C7E" w:rsidRDefault="002A5C7E" w:rsidP="0036570E">100%
+w14:paraId="6C1F9204" w14:textId="77777777" w:rsidR="002A7D96" w:rsidRPr="002A5C7E" w:rsidRDefault="002A7D96" w:rsidP="0036570E">-
+w14:paraId="15A252E2" w14:textId="77777777" w:rsidR="002A7D96" w:rsidRPr="00D23F8D" w:rsidRDefault="002A7D96" w:rsidP="002A7D96">
+w14:paraId="0F525703" w14:textId="77777777" w:rsidR="002A7D96" w:rsidRDefault="002A7D96" w:rsidP="002A7D96">Perangkat lunak yang digunakan pada matakuliah ini adalah sebagai berikut:
+w14:paraId="64E0B653" w14:textId="77777777" w:rsidR="002A7D96" w:rsidRPr="00A031F5" w:rsidRDefault="002A7D96" w:rsidP="002A7D96">This course uses the following software:
+w14:paraId="1BBF7CC0" w14:textId="77777777" w:rsidR="002A7D96" w:rsidRPr="007E1E52" w:rsidRDefault="002A7D96" w:rsidP="0036570E">Software
+w14:paraId="1C218920" w14:textId="77777777" w:rsidR="002A7D96" w:rsidRPr="00290165" w:rsidRDefault="002A7D96" w:rsidP="0036570E">Software
+w14:paraId="358A6E4E" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="004C5AE3" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">Android SDK API 37
+w14:paraId="026C7AD7" w14:textId="1AB67397" w:rsidR="002A7D96" w:rsidRPr="0009270D" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">Android Studio Quail 1 2026.1.1
+w14:paraId="26FC212B" w14:textId="494AB85F" w:rsidR="002A7D96" w:rsidRPr="00B57FC4" w:rsidRDefault="002A7D96" w:rsidP="002A7D96">
+w14:paraId="31914264" w14:textId="77777777" w:rsidR="002A7D96" w:rsidRPr="00D23F8D" w:rsidRDefault="002A7D96" w:rsidP="002A7D96">Ekstensi file yang harus dikumpulkan untuk matakuliah ini adalah sebagai berikut:
+w14:paraId="2CACD304" w14:textId="30CC447A" w:rsidR="002A7D96" w:rsidRPr="00A031F5" w:rsidRDefault="002A7D96" w:rsidP="002A7D96">Your answers must be in the following file extensions:
+w14:paraId="7D280E60" w14:textId="77777777" w:rsidR="002A7D96" w:rsidRPr="007E1E52" w:rsidRDefault="002A7D96" w:rsidP="0036570E">Tugas Mandiri
+w14:paraId="04BC757C" w14:textId="77777777" w:rsidR="002A7D96" w:rsidRPr="007E1E52" w:rsidRDefault="002A7D96" w:rsidP="0036570E">Assignment
+w14:paraId="4CF3CC38" w14:textId="77777777" w:rsidR="002A7D96" w:rsidRPr="007E1E52" w:rsidRDefault="002A7D96" w:rsidP="0036570E">Proyek
+w14:paraId="3FEE66B2" w14:textId="77777777" w:rsidR="002A7D96" w:rsidRPr="007E1E52" w:rsidRDefault="002A7D96" w:rsidP="0036570E">Project
+w14:paraId="37E69926" w14:textId="77777777" w:rsidR="002A7D96" w:rsidRPr="002B1798" w:rsidRDefault="002A7D96" w:rsidP="0036570E">UAP
+w14:paraId="248E2285" w14:textId="77777777" w:rsidR="002A7D96" w:rsidRPr="007E1E52" w:rsidRDefault="002A7D96" w:rsidP="0036570E">Final Exam
+w14:paraId="508156B1" w14:textId="4F3FE57A" w:rsidR="002A7D96" w:rsidRPr="002A5C7E" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">-
+w14:paraId="0CE79C0C" w14:textId="2AD85542" w:rsidR="002A7D96" w:rsidRPr="002A5C7E" w:rsidRDefault="002A5C7E" w:rsidP="0036570E">Android Folder Project Kotlin (CLASS, XML, Asset Files)
+w14:paraId="2C5A205F" w14:textId="77777777" w:rsidR="002A7D96" w:rsidRPr="002A5C7E" w:rsidRDefault="002A7D96" w:rsidP="0036570E">-
+w14:paraId="692B7858" w14:textId="276BC800" w:rsidR="00542F38" w:rsidRPr="00F23967" w:rsidRDefault="00542F38" w:rsidP="00F23967">
+w14:paraId="02C4CD86" w14:textId="24E91363" w:rsidR="00974E5F" w:rsidRPr="00D23F8D" w:rsidRDefault="00974E5F" w:rsidP="00974E5F">File yang harus dikumpulkan adalah keseluruhan jawaban beserta dengan aset yang digunakan (gambar, audio, video, dll) dan dokumentasi proyek yang berisikan link referensi aset dan penjelasan mengenai aplikasi yang dibuat (terlampir bersama dengan soal).
+w14:paraId="07CFBF10" w14:textId="6BF4B5E3" w:rsidR="00E77061" w:rsidRPr="00F23967" w:rsidRDefault="00E77061" w:rsidP="00E77061">Include other files that can support your project, such as: all files in your project, other files (image, audio, video, etc.) used in your project, *.doc file (documentation of your project) that contains all pages in your project, reference links of additional files (image, audio, video, etc.) used in your project, the description about how to use your application, etc.
+w14:paraId="702C8D29" w14:textId="34CC3E99" w:rsidR="00C92B14" w:rsidRDefault="00C92B14">
+w14:paraId="35780AD8" w14:textId="77777777" w:rsidR="00643F75" w:rsidRPr="00876A58" w:rsidRDefault="00643F75" w:rsidP="005B66A9">Soal
+w14:paraId="5944C88C" w14:textId="77777777" w:rsidR="004B47B5" w:rsidRPr="001E4042" w:rsidRDefault="004B47B5" w:rsidP="004B47B5">Case
+w14:paraId="3ECE9906" w14:textId="77777777" w:rsidR="00643F75" w:rsidRDefault="00643F75" w:rsidP="00643F75">
+w14:paraId="1DCED44D" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="00910635" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">ConcertX
+w14:paraId="22B34366" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="00745445" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">ConcertX is a mobile application that helps concert-goers discover, browse, and purchase tickets for live music concerts held across multiple cities and venues in Indonesia. Currently, ConcertX is trying to make concert-going more accessible by creating a mobile application based on the Android operating system that may be downloaded by customers, thus increasing ConcertX's reach among music fans. The application provides user authentication features, viewing all available concerts, purchasing tickets, searching for specific concerts, and checking each concert's venue location via Google Map.
+w14:paraId="522D6716" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">For the database engine, you are required to use SQLite. Below is the Entity-Relationship Diagram (ERD) used in this application.
+w14:paraId="32D89853" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">
+w14:paraId="3A58801E" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="00633423" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">Figure  SEQ Figure \* ARABIC 1. ERD of the Application’s Database
+w14:paraId="7037E22D" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="00EA030E" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">As stated above, this application will then need several pages to fulfill its purpose. The breakdown of those pages is described below:
+w14:paraId="2AECCC0A" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">Login Page
+w14:paraId="595C607E" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="00317768" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">This page contains a login form that will authenticate users to the application. The authentication process requires the user to input the registered username and password. The page has several components and validations, which are:
+w14:paraId="47EE98D7" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="009841B1" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">Use EditText for the username and password input field. Adjust the component's type to suit the proper purpose.
+w14:paraId="276A4C7E" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">Use the Button for the user to log in.
+w14:paraId="34055631" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="00D91B41" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">This Button will validate and authenticate the user. The login processes are:
+w14:paraId="4BC8562A" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="00EA030E" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">
+w14:paraId="5F9E6438" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">Validate that username must be filled.
+w14:paraId="5A77A5D0" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="00D80BC6" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">Validate that password must be filled.
+w14:paraId="3B2104DD" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="00D80BC6" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">Validate that username and password are registered in the application's database.
+w14:paraId="7CC46620" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="00D80BC6" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">If the validation fails, the application will show an error message according to the failure using Toast.
+w14:paraId="158EE3A5" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="00D80BC6" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">If the validations are fulfilled, generate the OTP Code by random six numbers and send it using SMS Manager API to authenticate the user's registered phone number.
+w14:paraId="25BFFAE6" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="00D80BC6" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">Redirect the logged-in user to the OTP Page.
+w14:paraId="510907BF" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="002C4B78" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">Use TextView that contains "Don't have an account? Register". This component will direct users to the Register Page whenever clicked by the user.
+w14:paraId="627AFB15" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="00D80BC6" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">
+w14:paraId="22FF4686" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">Register Page
+w14:paraId="364139C1" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="006C0CAF" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">This page contains a registration form that will be used to register a new user, which will then be stored in the application's database. The registration process requires a username, password, email, and phone number. The requirements for this form are:
+w14:paraId="7F5167FE" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="00520787" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">Use EditText for the username, password, email, and phone number input field. The component's type must be adjusted to suit the proper purpose.
+w14:paraId="710F7507" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">Use the Button for the user to register.
+w14:paraId="79099430" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="00DB09B4" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">This Button will validate and register the user. The registration processes are:
+w14:paraId="7F86DF02" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="00E35A91" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">Validate that all fields must be filled.
+w14:paraId="74264D61" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="00E35A91" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">Validate that username must be unique and not registered by other users.
+w14:paraId="7C73739A" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="00E35A91" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">Validate that password's length is at least five characters.
+w14:paraId="7426D467" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="00E35A91" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">Validate that the email is in a valid email format (contains '@' and a domain).
+w14:paraId="10AF5E32" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="00E35A91" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">Validate that the phone number contains only digits, between 10-13 characters in length, since it is used for OTP delivery.
+w14:paraId="32BD517F" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="00E35A91" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">UserID will be an integer that always increments.
+w14:paraId="23EC4ADB" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="00E35A91" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">If any validation fails, the application will show an error message according to the failure using Toast.
+w14:paraId="3B00859B" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="00E35A91" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">Otherwise, register the given information and store it in the application's database. The user will then be directed to the Login Page.
+w14:paraId="1E12612E" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="00E35A91" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">Use TextView for Login. This component contains "Already have an account? Login" which will redirect the user to the Login Page when clicked.
+w14:paraId="4226DB55" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="00E35A91" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">
+w14:paraId="67B91981" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">OTP Page
+w14:paraId="43144A99" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="00AD33B2" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">This page contains an OTP form that will be used to re-authenticate the user by OTP Code sent through SMS. The requirements for this form are:
+w14:paraId="7C7E9629" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="009C7561" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">Use EditText for the OTP Code input field.
+w14:paraId="1F53A725" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="009C7561" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">Use Button for the user to submit the code.
+w14:paraId="674000D8" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="009C7561" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">Validate that the OTP EditText must be filled.
+w14:paraId="1D6D4679" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="009C7561" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">Validate that the code typed by the user must be the same as the OTP Code sent via SMS, and must not be expired (codes expire 3 minutes after being sent).
+w14:paraId="043547EF" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="009C7561" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">If the OTP Code is not valid or has expired, show an error message using Toast.
+w14:paraId="0B15433D" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="009C7561" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">Otherwise, start the user's session and redirect the user to the Home Page.
+w14:paraId="49C14377" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">Use TextView for "Resend Code". This component will regenerate a new OTP Code, resend it via SMS, and enter a 30-second cooldown before it can be tapped again. Resending is limited to a maximum of three attempts per login.
+w14:paraId="164610F0" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="003D0208" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">
+w14:paraId="19047F76" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">Home Page
+w14:paraId="5C9A9527" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="00112282" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">This home page contains three sections: the home section, transaction section, and profile section. This application uses Bottom Navigation (a Menu component defined via a menu resource) to switch between these three sections. The details for the sections will be explained below:
+w14:paraId="3158D75B" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">Home Section 
+w14:paraId="384A7DE6" w14:textId="5CC7CEC2" w:rsidR="002A5C7E" w:rsidRPr="003E7C00" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">Show a list of all available concert data from the application's database. The data must be retrieved from a JSON API using the Volley library, then stored in the application's database. Use the Volley library to fetch information from the JSON data. The JSON data is available at https://gist.githubusercontent.com/axelkrnwn/31139c9cfee4aca4acee3a36907a8c7e/raw/f4be1d6783d4331363e92b1bc450bf77259ea07c/concertx.json. 
+w14:paraId="1CCCB11B" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="003E7C00" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">Use Recycler View to show the data. Show each concert's poster, title, venue, city, and date in every concert item.
+w14:paraId="73B31666" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">When a specific concert is clicked, redirect the user to the corresponding Concert Detail Page.
+w14:paraId="386F2CBC" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">Provide a search icon (ImageView) that redirects the user to the Search Page when tapped.
+w14:paraId="1C13EE82" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">
+w14:paraId="43B1AC45" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="002C6A10" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">
+w14:paraId="122AB201" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">Transaction Section
+w14:paraId="0AFB892A" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="00074F04" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">Get the transaction list for the specific logged-in user from the application's database.
+w14:paraId="6EC9B798" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="00074F04" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">Use Recycler View to show the data. Show concert's poster, concert's title, venue, date, and transaction quantity in every transaction item.
+w14:paraId="4B9529EB" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="00074F04" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">Provide Update and Delete Button in every transaction item, along with an EditText for entering the updated quantity.
+w14:paraId="34760532" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="00074F04" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">If the user clicks the Update button, validate the quantity with the details below:
+w14:paraId="2EB22D6D" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="004A750C" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">Validate quantity must be filled.
+w14:paraId="04857569" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="004A750C" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">Validate quantity must be a number and more than 0.
+w14:paraId="0EF5E336" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="004A750C" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">If any validation fails, the application will show an error message according to the failure (inline field error).
+w14:paraId="0A1A4C96" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">Otherwise, update the quantity of the selected transaction data in the application's database.
+w14:paraId="2DF8D249" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="00E12E0D" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">If the user clicks the Delete button, show a confirmation dialog before deleting the transaction to avoid human error.
+w14:paraId="3DA81269" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="00E12E0D" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">If the user has confirmed, delete the selected transaction in the application's database.
+w14:paraId="73D72274" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="00E32491" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">If the user has no transactions, show an empty-state message instead of a blank list.
+w14:paraId="1F51B3F4" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">Profile Section
+w14:paraId="1C715C34" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="007620C1" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">Show username, email, and phone number of the logged-in user (read-only).
+w14:paraId="43EAF216" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="007620C1" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">Provide a Logout Button to log the user out of the application.
+w14:paraId="2755FC80" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="007620C1" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">Show a confirmation dialog before the user logs out, to avoid human error.
+w14:paraId="28C4916B" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="000958B6" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">Redirect the user to the Login Page after successfully logging out, clearing the user's session.
+w14:paraId="180B8453" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="003D0208" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">
+w14:paraId="0CE01E73" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">Concert Detail Page
+w14:paraId="0CFCE165" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="00112282" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">This page will show detailed concert information for a specific concert from the application's database. Show the concert's poster, title, venue, city, date, price, and description. This page also provides a form for users to buy tickets, along with a map showing the concert's venue location. The requirements for this page are:
+w14:paraId="5C5F9B55" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="00C71C4B" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">Use EditText to enter the quantity of tickets the user wants to buy. The component's type must be adjusted to suit the proper purpose.
+w14:paraId="5AD6FC32" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="00C71C4B" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">Use Button for the user to buy the ticket. This button starts disabled and only becomes enabled once a valid quantity is entered.
+w14:paraId="0495EEB9" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="00C71C4B" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">Use Google Play Services for Android Maps SDK to display the venue's location with a marker, based on the latitude and longitude stored for that specific concert in the database. The marker is named after the venue.
+w14:paraId="06F3D98C" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">The Buy Button will validate and insert the transaction data into the application's database. The transaction process details are explained below:
+w14:paraId="53ED7506" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="00E62FDA" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">Validate quantity must be filled.
+w14:paraId="57AF449D" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="00E62FDA" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">Validate quantity must be a number and more than 0.
+w14:paraId="79E82847" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="00E62FDA" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">Validate quantity must not exceed the concert's available ticket stock.
+w14:paraId="5A5E258D" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="00E62FDA" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">If any validation fails, the application will show an error message according to the failure using Toast.
+w14:paraId="68D37281" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">Otherwise, insert the transaction of the selected concert and quantity into the application's database, decrement the concert's available stock, and show a success message using Toast.
+w14:paraId="12DCA85E" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="00373EBE" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">Put the marker on the specified location (latitude &amp; longitude) and name the marker. The details will be specified below: 
+w14:paraId="3633C809" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="006D4356" w:rsidRDefault="002A5C7E" w:rsidP="00E64FE4">Google Maps Details
+w14:paraId="0972517F" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="006D4356" w:rsidRDefault="002A5C7E" w:rsidP="00E64FE4">Marker Name
+w14:paraId="01AD39DA" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="006D4356" w:rsidRDefault="002A5C7E" w:rsidP="00E64FE4">City
+w14:paraId="6D9102F6" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="006D4356" w:rsidRDefault="002A5C7E" w:rsidP="00E64FE4">Latitude
+w14:paraId="6F2B7BFF" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="006D4356" w:rsidRDefault="002A5C7E" w:rsidP="00E64FE4">Longitude
+w14:paraId="3C1D991D" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="006D4356" w:rsidRDefault="002A5C7E" w:rsidP="00E64FE4">Indonesia Arena
+w14:paraId="5687D336" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="006D4356" w:rsidRDefault="002A5C7E" w:rsidP="00E64FE4">Jakarta
+w14:paraId="33BEAB1D" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="006D4356" w:rsidRDefault="002A5C7E" w:rsidP="00E64FE4">-6.2153
+w14:paraId="34B751FA" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="006D4356" w:rsidRDefault="002A5C7E" w:rsidP="00E64FE4">106.8036
+w14:paraId="19AAA060" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="006D4356" w:rsidRDefault="002A5C7E" w:rsidP="00E64FE4">Jogja Expo Center
+w14:paraId="41D7542C" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="006D4356" w:rsidRDefault="002A5C7E" w:rsidP="00E64FE4">Jogjakarta
+w14:paraId="7CC4F8E4" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="006D4356" w:rsidRDefault="002A5C7E" w:rsidP="00E64FE4">-7.7956
+w14:paraId="2B8D4C06" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="006D4356" w:rsidRDefault="002A5C7E" w:rsidP="00E64FE4">110.3865
+w14:paraId="2E3798E8" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="006D4356" w:rsidRDefault="002A5C7E" w:rsidP="00E64FE4">Grand City Convex
+w14:paraId="25F1CCFB" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="006D4356" w:rsidRDefault="002A5C7E" w:rsidP="00E64FE4">Surabaya
+w14:paraId="485184B6" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="006D4356" w:rsidRDefault="002A5C7E" w:rsidP="00E64FE4">-7.2575
+w14:paraId="7A5D178D" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="006D4356" w:rsidRDefault="002A5C7E" w:rsidP="00E64FE4">112.7521
+w14:paraId="7AA3F423" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="006C42F3" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">
+w14:paraId="7ED9D0DB" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">Search Page
+w14:paraId="052E625D" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="00112282" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">This page allows the user to search for a specific concert by title, artist, or city, without needing to fetch the data from the API again. The requirements for this page are:
+w14:paraId="5F80468D" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="00FF6CED" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">Use EditText for the user to type in a search keyword.
+w14:paraId="571F74F9" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="00FF6CED" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">Use Recycler View to show the filtered results, reusing the same item layout as the Home Section's concert list.
+w14:paraId="6CD767EB" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="00FF6CED" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">As the user types, filter the locally cached concert data in the application's database by title, artist, or city (case-insensitive, partial match).
+w14:paraId="1EBA9F0E" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="00FF6CED" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">If no concerts match the keyword, show an empty-state message ("No concerts found").
+w14:paraId="78749926" w14:textId="77777777" w:rsidR="002A5C7E" w:rsidRPr="006D4356" w:rsidRDefault="002A5C7E" w:rsidP="002A5C7E">When a specific concert result is clicked, redirect the user to the corresponding Concert Detail Page.
+w14:paraId="688DD6D1" w14:textId="6F0F6A4F" w:rsidR="008C6276" w:rsidRPr="002C31C4" w:rsidRDefault="008C6276" w:rsidP="002C31C4">

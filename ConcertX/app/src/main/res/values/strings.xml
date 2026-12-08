@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ConcertX</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_transaction">Transaction</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Auth -->
+    <string name="login_title">Login</string>
+    <string name="register_title">Register</string>
+    <string name="otp_title">OTP Verification</string>
+    <string name="hint_username">Username</string>
+    <string name="hint_password">Password</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_phone">Phone Number</string>
+    <string name="hint_otp_code">6-digit OTP Code</string>
+    <string name="btn_login">Login</string>
+    <string name="btn_register">Register</string>
+    <string name="btn_submit">Submit</string>
+    <string name="dont_have_account_register">Don\'t have an account? Register</string>
+    <string name="already_have_account_login">Already have an account? Login</string>
+    <string name="register_success">Registration successful. Please login.</string>
+    <string name="otp_sent_to">Enter the 6-digit code sent to %1$s</string>
+    <string name="otp_instruction">Enter the 6-digit verification code</string>
+    <string name="resend_code">Resend Code</string>
+    <string name="resend_code_cooldown">Resend Code (%1$ds)</string>
+    <string name="resend_code_ready">Resend Code (%1$d left)</string>
+    <string name="resend_limit_reached">Resend Limit Reached</string>
+    <string name="otp_resent">OTP code resent.</string>
+    <string name="debug_otp_toast">[Debug OTP: %1$s]</string>
+    <string name="auth_login_subtitle">Sign in to browse concerts and manage your tickets.</string>
+    <string name="auth_register_subtitle">Create an account to book live concert tickets.</string>
+    <string name="label_password">Password</string>
+    <string name="label_otp_code">6-Digit Verification Code</string>
+
+    <!-- Home & Search -->
+    <string name="home_title">Concerts</string>
+    <string name="search_concerts">Search concerts</string>
+    <string name="hint_search">Search by title, artist, or city</string>
+    <string name="no_concerts_found">No concerts found</string>
+    <string name="concert_poster_desc">Concert poster</string>
+    <string name="greeting_format">Hello, %1$s</string>
+    <string name="greeting_guest">Hello, Music Fan</string>
+    <string name="home_hero_title">Find Live Concerts</string>
+    <string name="home_search_placeholder">Search concerts, artists, or cities</string>
+    <string name="popular_concerts">Popular Concerts</string>
+    <string name="browse_by_city">Browse by City</string>
+    <string name="city_all">All</string>
+    <string name="city_jakarta">Jakarta</string>
+    <string name="city_jogjakarta">Jogjakarta</string>
+    <string name="city_surabaya">Surabaya</string>
+    <string name="empty_concerts_filtered">No concerts available for this city.</string>
+    <string name="loading_concerts">Loading concerts...</string>
+    <string name="btn_retry">Retry</string>
+    <string name="btn_back_desc">Go back</string>
+    <string name="btn_search_desc">Search concerts</string>
+    <string name="empty_search_hint">No concerts found. Try a concert title, artist, or city.</string>
+
+    <!-- Concert Detail -->
+    <string name="concert_detail_title">Concert Detail</string>
+    <string name="concert_price_format">Rp %1$s</string>
+    <string name="concert_stock_format">Available Stock: %1$d</string>
+    <string name="hint_quantity">Quantity</string>
+    <string name="btn_buy">Buy</string>
+    <string name="purchase_success">Ticket purchased successfully.</string>
+    <string name="invalid_concert">Concert not found.</string>
+    <string name="section_description">Description</string>
+    <string name="label_event_date">Event Date</string>
+    <string name="section_location_map">Location Map</string>
+    <string name="label_ticket_quantity">Tickets</string>
+
+    <!-- Transaction -->
+    <string name="transactions_title">My Transactions</string>
+    <string name="no_transactions_yet">No transactions yet</string>
+    <string name="transaction_current_qty">Purchased Qty: %1$d</string>
+    <string name="btn_update">Update</string>
+    <string name="btn_delete">Delete</string>
+    <string name="transaction_updated">Transaction updated.</string>
+    <string name="transaction_deleted">Transaction deleted.</string>
+    <string name="delete_dialog_title">Delete Transaction</string>
+    <string name="delete_dialog_message">Cancel tickets for %1$s?</string>
+    <string name="dialog_cancel">Cancel</string>
+    <string name="my_tickets_subtitle">Update quantities or cancel bookings anytime.</string>
+    <string name="empty_tickets_action">No tickets yet. Browse concerts on Home to book your first show.</string>
+    <string name="qty_badge_format">%1$d Tickets</string>
+
+    <!-- Profile -->
+    <string name="profile_title">Profile</string>
+    <string name="label_username">Username</string>
+    <string name="label_email">Email</string>
+    <string name="label_phone">Phone Number</string>
+    <string name="btn_logout">Logout</string>
+    <string name="logout_dialog_title">Logout</string>
+    <string name="logout_dialog_message">Are you sure you want to logout?</string>
+    <string name="account_details_title">Account Details</string>
+</resources>

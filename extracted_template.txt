@@ -1,0 +1,28 @@
+
+
+w14:paraId="5AA02682" w14:textId="27368E56" w:rsidR="000035F9" w:rsidRPr="00434074" w:rsidRDefault="000035F9" w:rsidP="004B6AFE">Project – External Documentation
+w14:paraId="49BCD7D9" w14:textId="77777777" w:rsidR="000035F9" w:rsidRPr="00876A58" w:rsidRDefault="000035F9" w:rsidP="00054DF7">
+w14:paraId="4CF23772" w14:textId="6CB18821" w:rsidR="000035F9" w:rsidRPr="00876A58" w:rsidRDefault="000035F9" w:rsidP="001E7ABE">
+w14:paraId="56B72069" w14:textId="387409EB" w:rsidR="000035F9" w:rsidRDefault="001D6A7A" w:rsidP="00DF7A94">COSC6103001
+w14:paraId="36656A16" w14:textId="05941F3E" w:rsidR="000035F9" w:rsidRPr="00876A58" w:rsidRDefault="001D6A7A" w:rsidP="00DF7A94">Mobile Technology Solution
+w14:paraId="6BA3B1F2" w14:textId="52A61D3F" w:rsidR="000035F9" w:rsidRPr="00876A58" w:rsidRDefault="000035F9" w:rsidP="001E7ABE">
+w14:paraId="20943E87" w14:textId="0047D00A" w:rsidR="000035F9" w:rsidRPr="006B7267" w:rsidRDefault="001D6A7A" w:rsidP="005B66A9">Odd Semester Year 2026/2027
+w14:paraId="22DD953F" w14:textId="342062DB" w:rsidR="000035F9" w:rsidRPr="001E7ABE" w:rsidRDefault="000035F9" w:rsidP="001E7ABE">
+w14:paraId="61BD2150" w14:textId="769A1CB2" w:rsidR="00643F75" w:rsidRPr="00277AB5" w:rsidRDefault="00643F75" w:rsidP="005B66A9"/>
+w14:paraId="5433A10A" w14:textId="77777777" w:rsidR="00740F48" w:rsidRDefault="009F37DD" w:rsidP="002F11B8">Project Title
+w14:paraId="66734042" w14:textId="38F022B0" w:rsidR="009F37DD" w:rsidRPr="00740F48" w:rsidRDefault="00272EAA" w:rsidP="002F11B8">TITLE
+w14:paraId="427A204C" w14:textId="7DF52455" w:rsidR="009F37DD" w:rsidRPr="00E55F16" w:rsidRDefault="009F37DD" w:rsidP="002F11B8">Introduction
+w14:paraId="407FD966" w14:textId="5032EEAD" w:rsidR="00740F48" w:rsidRPr="009F37DD" w:rsidRDefault="00AE7A98" w:rsidP="002F11B8">PROJECT EXPLANATION
+w14:paraId="12AE8008" w14:textId="31090EA6" w:rsidR="009F37DD" w:rsidRPr="00682E72" w:rsidRDefault="003F34E7" w:rsidP="002F11B8">Report / Documentation
+w14:paraId="7D4F41CF" w14:textId="7A3BC99B" w:rsidR="00B2372A" w:rsidRPr="00682E72" w:rsidRDefault="00B2372A" w:rsidP="002F11B8">REPORT / PRINT SCREEN &amp; DESCRIPTION
+w14:paraId="62B239BD" w14:textId="6D7FB6A3" w:rsidR="00B2372A" w:rsidRPr="00682E72" w:rsidRDefault="00B2372A" w:rsidP="002F11B8">REPORT / PRINT SCREEN &amp; DESCRIPTION
+w14:paraId="0B8F3D4A" w14:textId="16FA1255" w:rsidR="002F11B8" w:rsidRPr="00682E72" w:rsidRDefault="00D43382" w:rsidP="002F11B8">etc.
+w14:paraId="175CEEB2" w14:textId="7FC0DC62" w:rsidR="009F37DD" w:rsidRPr="00682E72" w:rsidRDefault="009F37DD" w:rsidP="002F11B8">Reference
+w14:paraId="24D38D92" w14:textId="4F999D39" w:rsidR="009F37DD" w:rsidRPr="00682E72" w:rsidRDefault="00D43382" w:rsidP="002F11B8">LINK / REFERENCES
+w14:paraId="14C5A7D8" w14:textId="1760FACC" w:rsidR="00D43382" w:rsidRPr="00682E72" w:rsidRDefault="00D43382" w:rsidP="00D43382">LINK / REFERENCES
+w14:paraId="181DA48F" w14:textId="43E113EE" w:rsidR="002F11B8" w:rsidRPr="00682E72" w:rsidRDefault="00D43382" w:rsidP="002F11B8">etc.
+w14:paraId="707473ED" w14:textId="30A4BEE6" w:rsidR="00682E72" w:rsidRPr="00682E72" w:rsidRDefault="00682E72" w:rsidP="00A60661">Group Member
+w14:paraId="06460C66" w14:textId="5E98EB7B" w:rsidR="002F5E84" w:rsidRDefault="00A81038" w:rsidP="00A60661">&lt;NIM&gt; – &lt;1st STUDENT NAME&gt;
+w14:paraId="4DC65843" w14:textId="3F0B50F6" w:rsidR="002F5E84" w:rsidRDefault="002F5E84" w:rsidP="00A60661">&lt;NIM&gt; – &lt;2nd STUDENT NAME&gt;
+w14:paraId="040070FD" w14:textId="533860E4" w:rsidR="002F5E84" w:rsidRDefault="002F5E84" w:rsidP="00A60661">&lt;NIM&gt; – &lt;3rd STUDENT NAME&gt;
+w14:paraId="4BB5B5E4" w14:textId="488FF4B5" w:rsidR="00D43382" w:rsidRPr="00682E72" w:rsidRDefault="002F5E84" w:rsidP="00D43382">&lt;NIM&gt; – &lt;4th STUDENT NAME&gt;
