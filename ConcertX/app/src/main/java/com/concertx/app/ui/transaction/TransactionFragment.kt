@@ -14,6 +14,7 @@ import com.concertx.app.ConcertXApplication
 import com.concertx.app.R
 import com.concertx.app.data.local.model.TransactionWithConcert
 import com.concertx.app.databinding.FragmentTransactionBinding
+import com.concertx.app.ui.common.EdgeToEdgeHelper
 import com.concertx.app.ui.common.ViewModelFactory
 import com.concertx.app.util.AppResult
 
@@ -42,6 +43,9 @@ class TransactionFragment : Fragment() {
 
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
+
+        EdgeToEdgeHelper.applyStatusBarTopInset(binding.headerContainer)
+        EdgeToEdgeHelper.applyNavBarBottomInset(binding.rvTransactions)
 
         transactionAdapter = TransactionAdapter(
             onUpdateClick = { transactionId, rawNewQty ->

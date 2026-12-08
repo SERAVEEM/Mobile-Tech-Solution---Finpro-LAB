@@ -4,8 +4,7 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/surface_canvas"
-    android:fitsSystemWindows="true">
+    android:background="@color/surface_canvas">
 
     <androidx.core.widget.NestedScrollView
         android:layout_width="0dp"
@@ -23,7 +22,7 @@
 
             <FrameLayout
                 android:layout_width="match_parent"
-                android:layout_height="280dp">
+                android:layout_height="330dp">
 
                 <ImageView
                     android:id="@+id/ivPoster"
@@ -35,29 +34,36 @@
 
                 <View
                     android:layout_width="match_parent"
-                    android:layout_height="96dp"
+                    android:layout_height="110dp"
                     android:background="@drawable/bg_poster_scrim_top" />
 
-                <ImageButton
-                    android:id="@+id/btnBack"
-                    android:layout_width="48dp"
-                    android:layout_height="48dp"
-                    android:layout_marginStart="16dp"
-                    android:layout_marginTop="16dp"
-                    android:background="@drawable/bg_circle_translucent_dark"
-                    android:contentDescription="@string/btn_back_desc"
-                    android:scaleType="center"
-                    android:src="@drawable/ic_arrow_back"
-                    app:tint="@color/ink_on_dark" />
+                <FrameLayout
+                    android:id="@+id/topBarOverlay"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:padding="16dp">
+
+                    <ImageButton
+                        android:id="@+id/btnBack"
+                        android:layout_width="48dp"
+                        android:layout_height="48dp"
+                        android:background="@drawable/bg_circle_translucent_dark"
+                        android:contentDescription="@string/btn_back_desc"
+                        android:scaleType="center"
+                        android:src="@drawable/ic_arrow_back"
+                        app:tint="@color/ink_on_dark" />
+                </FrameLayout>
             </FrameLayout>
 
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="-28dp"
+                android:layout_marginTop="-30dp"
                 android:background="@drawable/bg_curved_sheet_white"
                 android:orientation="vertical"
-                android:padding="24dp">
+                android:paddingHorizontal="24dp"
+                android:paddingTop="24dp"
+                android:paddingBottom="24dp">
 
                 <LinearLayout
                     android:layout_width="match_parent"
@@ -72,7 +78,7 @@
                         android:layout_marginEnd="12dp"
                         android:layout_weight="1"
                         android:textColor="@color/ink_primary"
-                        android:textSize="22sp"
+                        android:textSize="21sp"
                         android:textStyle="bold"
                         tools:text="LANY - a beautiful blur" />
 
@@ -83,7 +89,7 @@
                         android:background="@drawable/bg_pill_orange"
                         android:paddingHorizontal="14dp"
                         android:paddingVertical="7dp"
-                        android:textColor="@color/ink_on_dark"
+                        android:textColor="@color/ink_on_orange"
                         android:textSize="13sp"
                         android:textStyle="bold"
                         tools:text="Rp 1.550.000" />
@@ -102,7 +108,7 @@
                         android:contentDescription="@null"
                         android:importantForAccessibility="no"
                         android:src="@drawable/ic_ticket"
-                        app:tint="@color/accent_orange" />
+                        app:tint="@color/accent_orange_vibrant" />
 
                     <TextView
                         android:id="@+id/tvStock"
@@ -153,7 +159,7 @@
                             android:contentDescription="@null"
                             android:importantForAccessibility="no"
                             android:src="@drawable/ic_location"
-                            app:tint="@color/accent_orange" />
+                            app:tint="@color/accent_orange_vibrant" />
                     </FrameLayout>
 
                     <LinearLayout
@@ -202,7 +208,7 @@
                             android:contentDescription="@null"
                             android:importantForAccessibility="no"
                             android:src="@drawable/ic_calendar"
-                            app:tint="@color/accent_orange" />
+                            app:tint="@color/accent_orange_vibrant" />
                     </FrameLayout>
 
                     <LinearLayout
@@ -243,8 +249,8 @@
 
                 <com.google.android.material.card.MaterialCardView
                     android:layout_width="match_parent"
-                    android:layout_height="200dp"
-                    app:cardCornerRadius="16dp"
+                    android:layout_height="190dp"
+                    app:cardCornerRadius="18dp"
                     app:cardElevation="0dp"
                     app:strokeColor="@color/stroke_card"
                     app:strokeWidth="1dp">
@@ -264,67 +270,60 @@
         android:layout_width="0dp"
         android:layout_height="wrap_content"
         android:background="@color/surface_card"
-        android:orientation="vertical"
+        android:elevation="10dp"
+        android:gravity="bottom"
+        android:orientation="horizontal"
+        android:padding="16dp"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent">
 
-        <View
-            android:layout_width="match_parent"
-            android:layout_height="1dp"
-            android:background="@color/stroke_card" />
-
         <LinearLayout
-            android:layout_width="match_parent"
+            android:layout_width="88dp"
             android:layout_height="wrap_content"
-            android:gravity="bottom"
-            android:orientation="horizontal"
-            android:padding="16dp">
+            android:layout_marginEnd="12dp"
+            android:orientation="vertical">
 
-            <LinearLayout
-                android:layout_width="104dp"
+            <TextView
+                android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:layout_marginEnd="12dp"
-                android:orientation="vertical">
-
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_marginBottom="4dp"
-                    android:labelFor="@+id/etQuantity"
-                    android:text="@string/label_ticket_quantity"
-                    android:textColor="@color/ink_secondary"
-                    android:textSize="12sp"
-                    android:textStyle="bold" />
-
-                <EditText
-                    android:id="@+id/etQuantity"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:autofillHints=""
-                    android:background="@drawable/bg_input_field"
-                    android:gravity="center"
-                    android:hint="@string/hint_quantity"
-                    android:inputType="number"
-                    android:minHeight="48dp"
-                    android:paddingHorizontal="12dp"
-                    android:textColor="@color/ink_primary"
-                    android:textColorHint="@color/ink_secondary"
-                    android:textSize="15sp" />
-            </LinearLayout>
-
-            <androidx.appcompat.widget.AppCompatButton
-                android:id="@+id/btnBuy"
-                android:layout_width="0dp"
-                android:layout_height="50dp"
-                android:layout_weight="1"
-                android:background="@drawable/bg_pill_dark"
-                android:enabled="false"
-                android:text="@string/btn_buy"
-                android:textAllCaps="false"
-                android:textColor="@color/btn_primary_text"
-                android:textSize="15sp"
+                android:layout_marginBottom="4dp"
+                android:labelFor="@+id/etQuantity"
+                android:text="@string/label_ticket_quantity"
+                android:textColor="@color/ink_secondary"
+                android:textSize="12sp"
                 android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/etQuantity"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:autofillHints=""
+                android:background="@drawable/bg_input_field"
+                android:gravity="center"
+                android:hint="@string/hint_quantity"
+                android:inputType="number"
+                android:minHeight="48dp"
+                android:paddingHorizontal="10dp"
+                android:textColor="@color/ink_primary"
+                android:textColorHint="@color/ink_secondary"
+                android:textSize="15sp" />
         </LinearLayout>
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnBuy"
+            android:layout_width="0dp"
+            android:layout_height="52dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_pill_dark"
+            android:ellipsize="end"
+            android:enabled="false"
+            android:maxLines="1"
+            android:paddingHorizontal="12dp"
+            android:text="@string/btn_buy"
+            android:textAllCaps="false"
+            android:textColor="@color/btn_primary_text"
+            android:textSize="15sp"
+            android:textStyle="bold" />
     </LinearLayout>
 </androidx.constraintlayout.widget.ConstraintLayout>

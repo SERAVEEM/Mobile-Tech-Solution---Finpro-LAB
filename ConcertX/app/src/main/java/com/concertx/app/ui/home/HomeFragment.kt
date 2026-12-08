@@ -1,6 +1,7 @@
 package com.concertx.app.ui.home
 
 import android.content.Intent
+import android.graphics.Typeface
 import android.os.Bundle
 import android.view.LayoutInflater
 import android.view.View
@@ -15,6 +16,7 @@ import com.concertx.app.ConcertXApplication
 import com.concertx.app.R
 import com.concertx.app.data.local.entity.ConcertEntity
 import com.concertx.app.databinding.FragmentHomeBinding
+import com.concertx.app.ui.common.EdgeToEdgeHelper
 import com.concertx.app.ui.common.ViewModelFactory
 import com.concertx.app.ui.detail.ConcertDetailActivity
 import com.concertx.app.ui.search.SearchActivity
@@ -46,7 +48,9 @@ class HomeFragment : Fragment() {
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
 
-        concertAdapter = ConcertAdapter { concert ->
+        EdgeToEdgeHelper.applyStatusBarTopInset(binding.headerContent)
+
+        concertAdapter = ConcertAdapter(isHorizontal = true) { concert ->
             val intent = Intent(requireContext(), ConcertDetailActivity::class.java).apply {
                 putExtra(ConcertDetailActivity.EXTRA_CONCERT_ID, concert.concertId)
             }
@@ -54,12 +58,17 @@ class HomeFragment : Fragment() {
         }
 
         binding.rvConcerts.apply {
-            layoutManager = LinearLayoutManager(requireContext())
+            layoutManager = LinearLayoutManager(
+                requireContext(),
+                LinearLayoutManager.HORIZONTAL,
+                false
+            )
             adapter = concertAdapter
         }
 
         binding.searchBarContainer.setOnClickListener { openSearch() }
         binding.ivSearch.setOnClickListener { openSearch() }
+        binding.tvViewAll.setOnClickListener { openSearch() }
         binding.btnRetry.setOnClickListener { viewModel.syncConcertsIfNeeded() }
 
         setupCityChips()
@@ -89,6 +98,8 @@ class HomeFragment : Fragment() {
                 } else {
                     activeCity.equals(city, ignoreCase = true)
                 }
+                chip.isSelected = isSelected
+                chip.setTypeface(null, if (isSelected) Typeface.BOLD else Typeface.NORMAL)
                 chip.setBackgroundResource(
                     if (isSelected) R.drawable.bg_chip_selected else R.drawable.bg_chip_unselected
                 )

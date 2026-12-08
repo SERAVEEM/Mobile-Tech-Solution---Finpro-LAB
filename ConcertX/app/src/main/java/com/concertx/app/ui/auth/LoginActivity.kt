@@ -12,6 +12,7 @@ import androidx.core.content.ContextCompat
 import com.concertx.app.ConcertXApplication
 import com.concertx.app.R
 import com.concertx.app.databinding.ActivityLoginBinding
+import com.concertx.app.ui.common.EdgeToEdgeHelper
 import com.concertx.app.ui.common.ViewModelFactory
 import com.concertx.app.ui.main.MainActivity
 import com.concertx.app.util.AppResult
@@ -43,6 +44,9 @@ class LoginActivity : AppCompatActivity() {
 
         binding = ActivityLoginBinding.inflate(layoutInflater)
         setContentView(binding.root)
+        EdgeToEdgeHelper.enableDarkStageEdgeToEdge(this)
+        EdgeToEdgeHelper.applyStatusBarTopInset(binding.headerContainer)
+        EdgeToEdgeHelper.applyNavBarBottomInset(binding.formSheet)
 
         setupListeners()
         observeViewModel()

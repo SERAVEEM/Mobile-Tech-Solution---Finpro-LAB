@@ -7,9 +7,8 @@
     android:layout_marginBottom="14dp"
     app:cardBackgroundColor="@color/surface_card"
     app:cardCornerRadius="20dp"
-    app:cardElevation="2dp"
-    app:strokeColor="@color/stroke_card"
-    app:strokeWidth="1dp">
+    app:cardElevation="5dp"
+    app:strokeWidth="0dp">
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -70,7 +69,7 @@
                         android:contentDescription="@null"
                         android:importantForAccessibility="no"
                         android:src="@drawable/ic_location"
-                        app:tint="@color/ink_secondary" />
+                        app:tint="@color/accent_orange_vibrant" />
 
                     <TextView
                         android:id="@+id/tvVenue"
@@ -98,7 +97,7 @@
                         android:contentDescription="@null"
                         android:importantForAccessibility="no"
                         android:src="@drawable/ic_calendar"
-                        app:tint="@color/ink_secondary" />
+                        app:tint="@color/accent_orange_vibrant" />
 
                     <TextView
                         android:id="@+id/tvDate"
@@ -128,7 +127,7 @@
                         android:layout_height="wrap_content"
                         android:paddingHorizontal="10dp"
                         android:paddingVertical="4dp"
-                        android:textColor="@color/accent_orange"
+                        android:textColor="@color/accent_orange_text"
                         android:textSize="12sp"
                         android:textStyle="bold"
                         tools:text="Purchased Qty: 2" />

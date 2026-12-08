@@ -5,6 +5,7 @@
     <!-- Navigation -->
     <string name="nav_home">Home</string>
     <string name="nav_transaction">Transaction</string>
+    <string name="nav_tickets">Tickets</string>
     <string name="nav_profile">Profile</string>
 
     <!-- Auth -->
@@ -46,6 +47,7 @@
     <string name="home_hero_title">Find Live Concerts</string>
     <string name="home_search_placeholder">Search concerts, artists, or cities</string>
     <string name="popular_concerts">Popular Concerts</string>
+    <string name="view_all">View All</string>
     <string name="browse_by_city">Browse by City</string>
     <string name="city_all">All</string>
     <string name="city_jakarta">Jakarta</string>
@@ -64,6 +66,7 @@
     <string name="concert_stock_format">Available Stock: %1$d</string>
     <string name="hint_quantity">Quantity</string>
     <string name="btn_buy">Buy</string>
+    <string name="buy_ticket_total_format">Buy Ticket (%1$s)</string>
     <string name="purchase_success">Ticket purchased successfully.</string>
     <string name="invalid_concert">Concert not found.</string>
     <string name="section_description">Description</string>

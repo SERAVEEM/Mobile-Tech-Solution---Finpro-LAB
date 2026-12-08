@@ -12,6 +12,7 @@ import com.concertx.app.ConcertXApplication
 import com.concertx.app.R
 import com.concertx.app.databinding.FragmentProfileBinding
 import com.concertx.app.ui.auth.LoginActivity
+import com.concertx.app.ui.common.EdgeToEdgeHelper
 import com.concertx.app.ui.common.ViewModelFactory
 
 /**
@@ -37,6 +38,9 @@ class ProfileFragment : Fragment() {
 
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
+
+        EdgeToEdgeHelper.applyStatusBarTopInset(binding.headerContainer)
+        EdgeToEdgeHelper.applyNavBarBottomInset(binding.profileSheet)
 
         binding.btnLogout.setOnClickListener {
             confirmLogout()

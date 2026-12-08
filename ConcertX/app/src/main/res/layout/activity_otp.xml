@@ -4,8 +4,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@color/surface_card"
-    android:fillViewport="true"
-    android:fitsSystemWindows="true">
+    android:fillViewport="true">
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -13,12 +12,13 @@
         android:orientation="vertical">
 
         <LinearLayout
+            android:id="@+id/headerContainer"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:background="@drawable/bg_dark_header"
             android:orientation="vertical"
             android:paddingHorizontal="24dp"
-            android:paddingTop="20dp"
+            android:paddingTop="16dp"
             android:paddingBottom="56dp">
 
             <ImageButton
@@ -52,6 +52,7 @@
         </LinearLayout>
 
         <LinearLayout
+            android:id="@+id/formSheet"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="-28dp"
@@ -112,7 +113,7 @@
                 android:paddingHorizontal="16dp"
                 android:paddingVertical="12dp"
                 android:text="@string/resend_code"
-                android:textColor="@color/accent_orange"
+                android:textColor="@color/accent_orange_text"
                 android:textSize="14sp"
                 android:textStyle="bold" />
         </LinearLayout>

@@ -10,6 +10,7 @@ import androidx.core.view.isVisible
 import androidx.recyclerview.widget.LinearLayoutManager
 import com.concertx.app.ConcertXApplication
 import com.concertx.app.databinding.ActivitySearchBinding
+import com.concertx.app.ui.common.EdgeToEdgeHelper
 import com.concertx.app.ui.common.ViewModelFactory
 import com.concertx.app.ui.detail.ConcertDetailActivity
 import com.concertx.app.ui.home.ConcertAdapter
@@ -31,6 +32,9 @@ class SearchActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         binding = ActivitySearchBinding.inflate(layoutInflater)
         setContentView(binding.root)
+        EdgeToEdgeHelper.enableDarkStageEdgeToEdge(this)
+        EdgeToEdgeHelper.applyStatusBarTopInset(binding.headerContainer)
+        EdgeToEdgeHelper.applyNavBarBottomInset(binding.rvSearchResults)
 
         binding.btnBack.setOnClickListener {
             onBackPressedDispatcher.onBackPressed()

@@ -9,6 +9,7 @@ import androidx.core.content.ContextCompat
 import com.concertx.app.ConcertXApplication
 import com.concertx.app.R
 import com.concertx.app.databinding.ActivityOtpBinding
+import com.concertx.app.ui.common.EdgeToEdgeHelper
 import com.concertx.app.ui.common.ViewModelFactory
 import com.concertx.app.ui.main.MainActivity
 import com.concertx.app.util.AppResult
@@ -28,6 +29,9 @@ class OtpActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         binding = ActivityOtpBinding.inflate(layoutInflater)
         setContentView(binding.root)
+        EdgeToEdgeHelper.enableDarkStageEdgeToEdge(this)
+        EdgeToEdgeHelper.applyStatusBarTopInset(binding.headerContainer)
+        EdgeToEdgeHelper.applyNavBarBottomInset(binding.formSheet)
 
         val pendingPhone = viewModel.getPendingPhoneNumber()
         binding.tvOtpInstruction.text = if (!pendingPhone.isNullOrBlank()) {
@@ -122,7 +126,7 @@ class OtpActivity : AppCompatActivity() {
             }
         }
         val resendTextColor = if (binding.tvResendCode.isEnabled) {
-            R.color.accent_orange
+            R.color.accent_orange_text
         } else {
             R.color.ink_secondary
         }

@@ -1,6 +1,7 @@
 package com.concertx.app.ui.home
 
 import android.annotation.SuppressLint
+import android.util.TypedValue
 import android.view.LayoutInflater
 import android.view.ViewGroup
 import android.widget.ImageView
@@ -26,6 +27,7 @@ internal fun ImageView.loadConcertPoster(imageName: String) {
  * RecyclerView adapter displaying concerts using [DiffUtil] for Home and Search lists.
  */
 class ConcertAdapter(
+    private val isHorizontal: Boolean = false,
     private val onConcertClick: (ConcertEntity) -> Unit
 ) : ListAdapter<ConcertEntity, ConcertAdapter.ConcertViewHolder>(DIFF_CALLBACK) {
 
@@ -38,12 +40,31 @@ class ConcertAdapter(
             parent,
             false
         )
+        val metrics = parent.resources.displayMetrics
+        val lp = (binding.root.layoutParams as? RecyclerView.LayoutParams)
+            ?: RecyclerView.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT,
+                ViewGroup.LayoutParams.WRAP_CONTENT
+            )
+        if (isHorizontal) {
+            lp.width = dpToPx(296f, metrics)
+            lp.marginEnd = dpToPx(14f, metrics)
+            lp.bottomMargin = dpToPx(8f, metrics)
+        } else {
+            lp.width = ViewGroup.LayoutParams.MATCH_PARENT
+            lp.marginEnd = 0
+            lp.bottomMargin = dpToPx(14f, metrics)
+        }
+        binding.root.layoutParams = lp
         return ConcertViewHolder(binding)
     }
 
     override fun onBindViewHolder(holder: ConcertViewHolder, position: Int) {
         holder.bind(getItem(position))
     }
+
+    private fun dpToPx(dp: Float, metrics: android.util.DisplayMetrics): Int =
+        TypedValue.applyDimension(TypedValue.COMPLEX_UNIT_DIP, dp, metrics).toInt()
 
     inner class ConcertViewHolder(
         private val binding: ItemConcertBinding

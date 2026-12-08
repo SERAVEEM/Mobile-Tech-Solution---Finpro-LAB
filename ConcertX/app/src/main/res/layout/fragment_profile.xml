@@ -13,13 +13,14 @@
         android:orientation="vertical">
 
         <LinearLayout
+            android:id="@+id/headerContainer"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:background="@drawable/bg_dark_header"
             android:gravity="center_horizontal"
             android:orientation="vertical"
             android:paddingHorizontal="20dp"
-            android:paddingTop="28dp"
+            android:paddingTop="24dp"
             android:paddingBottom="56dp">
 
             <TextView
@@ -29,7 +30,7 @@
                 android:background="@drawable/bg_circle_avatar"
                 android:gravity="center"
                 android:text="C"
-                android:textColor="@color/ink_on_dark"
+                android:textColor="@color/ink_on_orange"
                 android:textSize="28sp"
                 android:textStyle="bold"
                 tools:text="A" />
@@ -46,10 +47,13 @@
         </LinearLayout>
 
         <LinearLayout
+            android:id="@+id/profileSheet"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="-28dp"
             android:background="@drawable/bg_curved_sheet"
+            android:clipChildren="false"
+            android:clipToPadding="false"
             android:orientation="vertical"
             android:padding="20dp">
 
@@ -58,9 +62,8 @@
                 android:layout_height="wrap_content"
                 app:cardBackgroundColor="@color/surface_card"
                 app:cardCornerRadius="20dp"
-                app:cardElevation="2dp"
-                app:strokeColor="@color/stroke_card"
-                app:strokeWidth="1dp">
+                app:cardElevation="5dp"
+                app:strokeWidth="0dp">
 
                 <LinearLayout
                     android:layout_width="match_parent"
@@ -95,7 +98,7 @@
                                 android:contentDescription="@null"
                                 android:importantForAccessibility="no"
                                 android:src="@drawable/ic_person"
-                                app:tint="@color/accent_orange" />
+                                app:tint="@color/accent_orange_vibrant" />
                         </FrameLayout>
 
                         <LinearLayout
@@ -148,7 +151,7 @@
                                 android:contentDescription="@null"
                                 android:importantForAccessibility="no"
                                 android:src="@drawable/ic_email"
-                                app:tint="@color/accent_orange" />
+                                app:tint="@color/accent_orange_vibrant" />
                         </FrameLayout>
 
                         <LinearLayout
@@ -201,7 +204,7 @@
                                 android:contentDescription="@null"
                                 android:importantForAccessibility="no"
                                 android:src="@drawable/ic_phone"
-                                app:tint="@color/accent_orange" />
+                                app:tint="@color/accent_orange_vibrant" />
                         </FrameLayout>
 
                         <LinearLayout

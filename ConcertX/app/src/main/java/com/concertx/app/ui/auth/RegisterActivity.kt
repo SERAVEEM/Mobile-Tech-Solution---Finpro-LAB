@@ -7,6 +7,7 @@ import androidx.appcompat.app.AppCompatActivity
 import com.concertx.app.ConcertXApplication
 import com.concertx.app.R
 import com.concertx.app.databinding.ActivityRegisterBinding
+import com.concertx.app.ui.common.EdgeToEdgeHelper
 import com.concertx.app.ui.common.ViewModelFactory
 import com.concertx.app.util.AppResult
 
@@ -25,6 +26,9 @@ class RegisterActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         binding = ActivityRegisterBinding.inflate(layoutInflater)
         setContentView(binding.root)
+        EdgeToEdgeHelper.enableDarkStageEdgeToEdge(this)
+        EdgeToEdgeHelper.applyStatusBarTopInset(binding.headerContainer)
+        EdgeToEdgeHelper.applyNavBarBottomInset(binding.formSheet)
 
         setupListeners()
         observeViewModel()

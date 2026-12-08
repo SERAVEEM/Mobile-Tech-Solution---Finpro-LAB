@@ -10,9 +10,11 @@ import com.concertx.app.ConcertXApplication
 import com.concertx.app.R
 import com.concertx.app.data.local.entity.ConcertEntity
 import com.concertx.app.databinding.ActivityConcertDetailBinding
+import com.concertx.app.ui.common.EdgeToEdgeHelper
 import com.concertx.app.ui.common.ViewModelFactory
 import com.concertx.app.ui.home.loadConcertPoster
 import com.concertx.app.util.AppResult
+import com.concertx.app.util.Validators
 import com.google.android.gms.maps.CameraUpdateFactory
 import com.google.android.gms.maps.GoogleMap
 import com.google.android.gms.maps.OnMapReadyCallback
@@ -51,6 +53,9 @@ class ConcertDetailActivity : AppCompatActivity(), OnMapReadyCallback {
 
         binding = ActivityConcertDetailBinding.inflate(layoutInflater)
         setContentView(binding.root)
+        EdgeToEdgeHelper.enableDarkStageEdgeToEdge(this)
+        EdgeToEdgeHelper.applyStatusBarTopInset(binding.topBarOverlay)
+        EdgeToEdgeHelper.applyNavBarBottomInset(binding.layoutPurchaseBar)
 
         val mapFragment =
             supportFragmentManager.findFragmentById(R.id.mapFragment) as? SupportMapFragment
@@ -76,6 +81,7 @@ class ConcertDetailActivity : AppCompatActivity(), OnMapReadyCallback {
             override fun onTextChanged(s: CharSequence?, start: Int, before: Int, count: Int) = Unit
             override fun afterTextChanged(s: Editable?) {
                 viewModel.onQuantityChanged(s?.toString().orEmpty())
+                updateBuyButtonText()
             }
         })
 
@@ -91,6 +97,7 @@ class ConcertDetailActivity : AppCompatActivity(), OnMapReadyCallback {
                 bindConcert(concert)
                 renderMapMarkerIfReady()
             }
+            updateBuyButtonText()
         }
 
         viewModel.isBuyEnabled.observe(this) { isEnabled ->
@@ -108,6 +115,26 @@ class ConcertDetailActivity : AppCompatActivity(), OnMapReadyCallback {
                     Toast.makeText(this, result.message, Toast.LENGTH_SHORT).show()
                 }
             }
+        }
+    }
+
+    private fun updateBuyButtonText() {
+        val concert = currentConcert
+        val rawQty = binding.etQuantity.text?.toString().orEmpty()
+        val qty = rawQty.trim().toIntOrNull()
+        binding.btnBuy.text = if (
+            concert != null &&
+            qty != null &&
+            qty > 0 &&
+            Validators.isValidPurchaseInput(rawQty, concert.stock)
+        ) {
+            val formattedTotal = getString(
+                R.string.concert_price_format,
+                priceFormatter.format(qty.toLong() * concert.price.toLong())
+            )
+            getString(R.string.buy_ticket_total_format, formattedTotal)
+        } else {
+            getString(R.string.btn_buy)
         }
     }
 

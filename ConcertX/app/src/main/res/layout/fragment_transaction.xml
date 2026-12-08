@@ -6,12 +6,13 @@
     android:orientation="vertical">
 
     <LinearLayout
+        android:id="@+id/headerContainer"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:background="@drawable/bg_dark_header"
         android:orientation="vertical"
         android:paddingHorizontal="20dp"
-        android:paddingTop="20dp"
+        android:paddingTop="14dp"
         android:paddingBottom="48dp">
 
         <TextView
@@ -43,6 +44,7 @@
             android:id="@+id/rvTransactions"
             android:layout_width="match_parent"
             android:layout_height="match_parent"
+            android:clipChildren="false"
             android:clipToPadding="false"
             android:paddingHorizontal="20dp"
             android:paddingTop="16dp"

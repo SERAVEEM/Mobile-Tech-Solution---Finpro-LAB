@@ -7,8 +7,12 @@
         <item name="colorOnSecondary">@color/ink_on_dark</item>
         <item name="colorSurface">@color/surface_card</item>
         <item name="colorOnSurface">@color/ink_primary</item>
+        <item name="elevationOverlayEnabled">false</item>
+        <item name="android:fontFamily">@font/plus_jakarta_sans</item>
+        <item name="fontFamily">@font/plus_jakarta_sans</item>
         <item name="android:windowBackground">@color/surface_canvas</item>
-        <item name="android:statusBarColor">@color/stage_dark</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@color/surface_card</item>
         <item name="android:windowLightStatusBar">false</item>
     </style>
 </resources>

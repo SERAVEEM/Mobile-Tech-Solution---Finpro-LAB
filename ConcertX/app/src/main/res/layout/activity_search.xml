@@ -4,10 +4,10 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@color/surface_canvas"
-    android:fitsSystemWindows="true"
     android:orientation="vertical">
 
     <LinearLayout
+        android:id="@+id/headerContainer"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:background="@drawable/bg_dark_header"
@@ -22,32 +22,52 @@
             android:id="@+id/btnBack"
             android:layout_width="48dp"
             android:layout_height="48dp"
+            android:layout_gravity="bottom"
             android:background="?attr/selectableItemBackgroundBorderless"
             android:contentDescription="@string/btn_back_desc"
             android:scaleType="center"
             android:src="@drawable/ic_arrow_back"
             app:tint="@color/ink_on_dark" />
 
-        <EditText
-            android:id="@+id/etSearch"
+        <LinearLayout
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_marginStart="8dp"
             android:layout_weight="1"
-            android:autofillHints=""
-            android:background="@drawable/bg_search_dark"
-            android:drawableStart="@drawable/ic_search"
-            android:drawablePadding="10dp"
-            android:drawableTint="@color/ink_on_dark_muted"
-            android:hint="@string/hint_search"
-            android:imeOptions="actionSearch"
-            android:inputType="text"
-            android:maxLines="1"
-            android:minHeight="48dp"
-            android:paddingHorizontal="16dp"
-            android:textColor="@color/ink_on_dark"
-            android:textColorHint="@color/ink_on_dark_muted"
-            android:textSize="14sp" />
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tvSearchLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                android:layout_marginBottom="6dp"
+                android:labelFor="@+id/etSearch"
+                android:text="@string/btn_search_desc"
+                android:textColor="@color/ink_on_dark_muted"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/etSearch"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:autofillHints=""
+                android:background="@drawable/bg_search_dark"
+                android:contentDescription="@string/btn_search_desc"
+                android:drawableStart="@drawable/ic_search"
+                android:drawablePadding="10dp"
+                android:drawableTint="@color/ink_on_dark_muted"
+                android:hint="@string/hint_search"
+                android:imeOptions="actionSearch"
+                android:inputType="text"
+                android:maxLines="1"
+                android:minHeight="48dp"
+                android:paddingHorizontal="16dp"
+                android:textColor="@color/ink_on_dark"
+                android:textColorHint="@color/ink_on_dark_muted"
+                android:textSize="14sp" />
+        </LinearLayout>
     </LinearLayout>
 
     <FrameLayout
@@ -55,15 +75,16 @@
         android:layout_height="0dp"
         android:layout_marginTop="-28dp"
         android:layout_weight="1"
-        android:background="@drawable/bg_curved_sheet"
-        android:paddingHorizontal="20dp"
-        android:paddingTop="20dp">
+        android:background="@drawable/bg_curved_sheet">
 
         <androidx.recyclerview.widget.RecyclerView
             android:id="@+id/rvSearchResults"
             android:layout_width="match_parent"
             android:layout_height="match_parent"
+            android:clipChildren="false"
             android:clipToPadding="false"
+            android:paddingHorizontal="20dp"
+            android:paddingTop="20dp"
             android:paddingBottom="16dp" />
 
         <TextView

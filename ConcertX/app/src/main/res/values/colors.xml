@@ -1,13 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="stage_dark">#1C212D</color>
-    <color name="stage_dark_elevated">#2A3142</color>
-    <color name="stage_dark_top">#151923</color>
-    <color name="surface_canvas">#F7F7F9</color>
+    <color name="stage_dark">#181C26</color>
+    <color name="stage_dark_top">#12151D</color>
+    <color name="stage_dark_bottom">#242A38</color>
+    <color name="stage_dark_elevated">#2B3242</color>
+    <color name="surface_canvas">#F6F7FA</color>
     <color name="surface_card">#FFFFFF</color>
 
-    <color name="accent_orange">#BB4900</color>
-    <color name="accent_orange_soft">#FFF0E5</color>
+    <color name="accent_orange_vibrant">#F27D2C</color>
+    <color name="ink_on_orange">#0D0F14</color>
+    <color name="accent_orange_text">#BA4800</color>
+    <color name="accent_orange">#BA4800</color>
+    <color name="accent_orange_soft">#FFF1E6</color>
 
     <color name="ink_primary">#14171F</color>
     <color name="ink_secondary">#5C6370</color>
@@ -24,6 +28,6 @@
     <color name="semantic_danger_soft">#FDECEC</color>
 
     <color name="scrim_dark_top">#9914171F</color>
-    <color name="search_dark_fill">#2E3546</color>
+    <color name="search_dark_fill">#303645</color>
     <color name="search_dark_stroke">#798399</color>
 </resources>
