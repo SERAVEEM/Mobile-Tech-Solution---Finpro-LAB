@@ -249,15 +249,14 @@
 
                 <com.google.android.material.card.MaterialCardView
                     android:layout_width="match_parent"
-                    android:layout_height="190dp"
+                    android:layout_height="220dp"
                     app:cardCornerRadius="18dp"
                     app:cardElevation="0dp"
                     app:strokeColor="@color/stroke_card"
                     app:strokeWidth="1dp">
 
-                    <androidx.fragment.app.FragmentContainerView
-                        android:id="@+id/mapFragment"
-                        android:name="com.google.android.gms.maps.SupportMapFragment"
+                    <org.osmdroid.views.MapView
+                        android:id="@+id/mapView"
                         android:layout_width="match_parent"
                         android:layout_height="match_parent" />
                 </com.google.android.material.card.MaterialCardView>
